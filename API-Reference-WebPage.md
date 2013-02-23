@@ -622,6 +622,8 @@ page.onConsoleMessage = function(msg, lineNum, sourceId) {
 };
 ```
 
+Note: line number and source identifier are not used yet, at least in phantomJS <= 1.8.1. You receive undefined values.
+
 <a name="webpage-onError" />
 #### `onError` ####
 **Introduced:** PhantomJS 1.5  
