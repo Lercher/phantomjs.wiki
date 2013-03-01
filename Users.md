@@ -16,6 +16,8 @@ The following open-source projects are using PhantomJS as part of the testing wo
 
 [Apache Thrift](http://thrift.apache.org) uses PhantomJS combined with QUnit for the test suite.
 
+[A Spanish Life](http://aspanishlife.com) uses PhantomJS to generate advertisement images from user content. 
+
 [Betfair](http://betfair.com) uses PhantomJS for JSUnit Testing Tool.
 
 [CircuitLab](http://circuitlab.com) uses PhantomJS to render electronic schematic into professional-quality images and PDF (source: [blog post](https://www.circuitlab.com/blog/2012/06/20/rendering-16_000-schematics-in-the-cloud-with-rabbitmq-and/))
