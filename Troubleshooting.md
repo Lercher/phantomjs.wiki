@@ -57,9 +57,9 @@ To debug inside a target web page requires two inspectors and a multi-step proce
 function debugPage() {
   console.log("Refresh a second debugger-port page and open a second webkit inspector for the target page.");
   console.log("Letting this page continue will then trigger a break in the target page.");
-  debugger; // wait while dev opens second debugger
+  debugger; // pause here in first web browser tab for steps 5 & 6
   page.evaluateAsync(function() {
-    debugger;
+    debugger; // step 7 will wait here in the second web browser tab
   });
 }
 ```
