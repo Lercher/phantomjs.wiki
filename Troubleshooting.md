@@ -67,10 +67,12 @@ function debugPage() {
 1. start on command line with remote-debugger-port option.
 1. navigate to debugging port in web browser
 1. get first web inspector for phantom context
-1. ```__run()```, then hit first debugger point
-1. navigate to debugging port in web browser again
-1. get second web inspector for page context
-1. return the first web inspector tab and click continue on debugger
+1. from the web browser console execute ```__run()```, which will hit first debugger point
+1. navigate to debugging port in a second web browser tab
+1. get second web inspector (for page context)
+1. return to the first web inspector tab and click continue on debugger
+1. navigate back to second tab and you should find debugger waiting
+
 
 ### Interactive Mode (REPL)
 
