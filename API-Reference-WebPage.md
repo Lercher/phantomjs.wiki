@@ -737,7 +737,7 @@ This callback is invoked when there is a JavaScript `prompt` on the web page. Th
 Example:
 ```js
 page.onPrompt = function(msg, defaultVal) {
-    if (msg === 'What's your name?') {
+    if (msg === "What's your name?") {
         return 'PhantomJS';
     }
     return defaultVal;
