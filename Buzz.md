@@ -4,6 +4,18 @@
 
 ## 2013
 
+Headless Functional Testing with Selenium and PhantomJS (Denis Sokolov, Mar 5, 2013)<br/>
+http://net.tutsplus.com/tutorials/javascript-ajax/headless-functional-testing-with-selenium-and-phantomjs/
+
+Headless browser testing with PhantomJS and CasperJS (Andy Kelk, Feb 27, 2013)<br/>
+http://www.andykelk.net/blog/tech/headless-browser-testing-with-phantomjs-and-casperjs
+
+Headless browser testing with PhantomJS, Selenium WebDriver, C#, NUnit and Mono (Andy Kelk, Feb 26, 2013)<br/>
+http://www.andykelk.net/blog/tech/headless-browser-testing-with-phantomjs-selenium-webdriver-c-nunit-and-mono
+
+Watir, WebDriver, PhantomJS (Tom Morris, Feb 23, 2013)<br/>
+http://tommorris.org/posts/8109
+
 Server-Side XSS Attack Detection with ModSecurity and PhantomJS (Ryan Barnett, Feb 8, 2013)<br/>
 http://blog.spiderlabs.com/2013/02/server-site-xss-attack-detection-with-modsecurity-and-phantomjs.html
 
@@ -15,6 +27,9 @@ http://www.binarywebpark.com/javascript-testing-with-cucumber-capybara-poltergei
 
 UI-testing (EPiServer): the need for speed (Stefan Forsberg, Jan 25, 2013)<br/>
 http://www.popkram.com/blog/2013/01/ui-testing-episerver-the-need-for-speed/
+
+tubes.io: CasperJS Now Available (Dave Kuhn, Jan 24, 2013)<br/>
+http://tubes.io/blog/2013/01/24/casperjs-now-available/
 
 Automating Rasterization of HTML elements on a Page (Stephen James, Jan 16, 2013)<br/>
 http://stephenjamescode.blogspot.com/2013/01/automating-rasterization-of-html.html
