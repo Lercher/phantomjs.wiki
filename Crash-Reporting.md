@@ -21,6 +21,8 @@ You can post the crash dump to an issue, but it will help us solve your problem 
 
    Obviously, substitute the path to your own crash dump.
 
+   If there is no output at all, remove the error output redirect and look for permission issues.
+
 4. You should see a trace containing lines like:
 
 ```
