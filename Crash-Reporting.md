@@ -13,7 +13,7 @@ You can post the crash dump to an issue, but it will help us solve your problem 
 
 1. Obtain the appropriate symbol files from the [downloads page](https://code.google.com/p/phantomjs/downloads/list). Make sure to get the correct tarball which matches the binary you are running.
 
-2. Extract the tarball and cd into the directory.
+2. Extract the tarball and cd into the directory. (`tar -xjvf phantomjs-[version]-symbols.tar.bz2`)
 
 3. Run:
 
