@@ -561,7 +561,7 @@ page.onCallback = function(data) {
 };
 ```
 
-Additionally, note that the `WebPage#onCallback` handler can return a data object that will be curried back as the result of the originating `window.callPhantom` call, too.
+Additionally, note that the `WebPage#onCallback` handler can return a data object that will be carried back as the result of the originating `window.callPhantom` call, too.
 
 Example:  
 _WebPage (client-side)_  
