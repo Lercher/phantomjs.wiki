@@ -782,7 +782,7 @@ The `response` metadata object contains these properties:
  * `url`: the URL of the requested resource
  * `time`: Date object containing the date of the response
  * `headers`: list of http headers
- * `bodySize`: size of the received content (entire content or chunk content)
+ * `bodySize`: size of the received content decompressed (entire content or chunk content)
  * `contentType`: the content type if specified
  * `redirectURL`: if there is a redirection, the redirected URL
  * `stage`: "start", "end" (FIXME: other value for intermediate chunk?)
