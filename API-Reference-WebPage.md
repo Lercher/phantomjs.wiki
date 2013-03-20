@@ -765,7 +765,7 @@ The `requestData` metadata object contains these properties:
 
 The `networkRequest` object contains these functions:
 
- * `abort()`: aborts the current network request. Aborting the current network request will invoke ([`onResourceError`](#webpage-resourceRequested)) callback.
+ * `abort()`: aborts the current network request. Aborting the current network request will invoke ([`onResourceError`](#webpage-onResourceError)) callback.
  * `changeUrl(url)`: changes the current URL of the network request.
 
 <a name="webpage-onResourceReceived" />
@@ -808,6 +808,26 @@ page.onUrlChanged = function(targetUrl) {
 To retrieve the old URL, use the onLoadStarted callback.
 
 
+<a name="webpage-onResourceError" />
+#### `onResourceError` ####
+**Introduced:** PhantomJS 1.9
+This callback is invoked when a web page was unable to load resource. The only argument to the callback is
+the `resourceError` metadata object.
+
+Example:
+```js
+page.onResourceError = function(resourceError) {
+    console.log('Unable to load resource (URL:' + resourceError.url + ')');
+    console.log('Error code: ' + errorData.errorCode + '. Description: ' + errorData.errorString);
+};
+```
+The `resourceError` metadata object contains these properties:
+
+ * `url`: the resource url
+ * `errorCode`: the error code 
+ * `errorString`: the error description
+
+
 <a name="webpage-callbacks-triggers" />
 ### Callbacks triggers ###
 
@@ -847,7 +867,6 @@ These function call callbacks. Used for tests...
 #### `rawPageCreated(page)` ####
 
 
-
 <a name="webpage-resourceReceived" />
 #### `resourceReceived(request)` ####
 
@@ -856,6 +875,9 @@ These function call callbacks. Used for tests...
 #### `resourceRequested(resource)` ####
 
 
+<a name="webpage-resourceError" />
+#### `resourceError(resource)` ####
+
+
 <a name="webpage-urlChanged" />
 #### `urlChanged(url)` ####
-
