@@ -40,7 +40,7 @@ The following open-source projects are using PhantomJS as part of the testing wo
 
 [Superius](http://www.superius.hr) uses PhantomJS for QUnit tests of their dynamically created mobile business web applications.
 
-[Thomson Reuters](http://thomsonreuters.com) uses PhantomJS to run QUnit legacy JsUnit tests as an Ant target during CI builds (source: [email](https://groups.google.com/d/topic/phantomjs/tJhjQFZJAs4/discussion) from James Greene).
+[Thomson Reuters](http://thomsonreuters.com) uses PhantomJS to run QUnit and [legacy] JsUnit tests as an Ant target during CI builds (source: [email](https://groups.google.com/d/topic/phantomjs/tJhjQFZJAs4/discussion) from James Greene).
 
 [Time Warner Cable](http://www.timewarnercable.com) uses PhantomJS with CoffeeScript + Jasmine for JavaScript build and JUnit XML for Jenkins continuous integration.
 
