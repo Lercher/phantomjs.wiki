@@ -747,21 +747,26 @@ page.onPrompt = function(msg, defaultVal) {
 <a name="webpage-onResourceRequested" />
 #### `onResourceRequested` ####
 **Introduced:** PhantomJS 1.2  
-This callback is invoked when the page requests a resource. The only argument to the callback is the `request` metadata object.
+This callback is invoked when the page requests a resource. The first argument to the callback is the `requestData` metadata object. The second argument is the `networkRequest` object itself.
 
 Example:
 ```js
-page.onResourceRequested = function(request) {
-    console.log('Request (#' + request.id + '): ' + JSON.stringify(request));
+page.onResourceRequested = function(requestData, networkRequest) {
+    console.log('Request (#' + requestData.id + '): ' + JSON.stringify(requestData));
 };
 ```
-The `request` metadata object contains these properties:
+The `requestData` metadata object contains these properties:
 
  * `id`: the number of the requested resource
  * `method`: http method
  * `url`: the URL of the requested resource
  * `time`: Date object containing the date of the request
  * `headers`: list of http headers
+
+The `networkRequest` object contains these functions:
+
+ * `abort()`: aborts the current network request. Aborting the current network request will invoke ([`onResourceError`](#webpage-resourceRequested)) callback.
+ * `changeUrl(url)`: changes the current URL of the network request.
 
 <a name="webpage-onResourceReceived" />
 #### `onResourceReceived` ####
@@ -853,5 +858,4 @@ These function call callbacks. Used for tests...
 
 <a name="webpage-urlChanged" />
 #### `urlChanged(url)` ####
-
 
