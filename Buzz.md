@@ -4,6 +4,9 @@
 
 ## 2013
 
+Getting Started with GhostDriver and PhantomJs (Manoj Kumar, Mar 25, 2013)<br/>
+http://assertselenium.com/2013/03/25/getting-started-with-ghostdriver-phantomjs/
+
 Headless Functional Testing with Selenium and PhantomJS (Denis Sokolov, Mar 5, 2013)<br/>
 http://net.tutsplus.com/tutorials/javascript-ajax/headless-functional-testing-with-selenium-and-phantomjs/
 
