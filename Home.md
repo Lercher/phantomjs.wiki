@@ -11,6 +11,7 @@
 * [[Screen Capture|Screen Capture]]
 * [[Network Monitoring|Network Monitoring]]
 * [[Page Automation|Page Automation]]
+* [[Inter-Process Communication|Inter-Process Communication]]
 * [[API Reference|API Reference]]
 
 ## Get Help
