@@ -6,10 +6,12 @@ There are multiple ways to handle inter-process communication between PhantomJS 
 * sockets
 * named pipes
 
+
 ## HTTP
 
 * outgoing HTTP requests (to other processes/services)
 * incoming HTTP requests (server)
 
-## stdin & stdout
+
+## stdin, stdout, and stderr
 ???
