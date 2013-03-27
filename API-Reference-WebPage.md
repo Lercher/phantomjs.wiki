@@ -818,7 +818,7 @@ Example:
 ```js
 page.onResourceError = function(resourceError) {
     console.log('Unable to load resource (URL:' + resourceError.url + ')');
-    console.log('Error code: ' + errorData.errorCode + '. Description: ' + errorData.errorString);
+    console.log('Error code: ' + resourceError.errorCode + '. Description: ' + resourceError.errorString);
 };
 ```
 The `resourceError` metadata object contains these properties:
