@@ -9,11 +9,10 @@ There are multiple ways to handle inter-process communication between PhantomJS 
 ## HTTP
 
 * outgoing HTTP requests (to other processes/services)
-** GET/POST data to a server endpoint
-** GET/POST data to a server endpoint, parse resulting JSON/XML/HTML/etc.
+  * GET/POST data to a server endpoint
+  * GET/POST data to a server endpoint, parse resulting JSON/XML/HTML/etc.
 
 * incoming HTTP requests (server)
-
 * route PhantomJS traffic through an HTTPS proxy like mitmproxy/libmproxy
 
 ## Websockets inside a WebPage context
