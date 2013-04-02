@@ -45,7 +45,7 @@ var page = new WebPage();
 
 ### Callbacks list ###
 
-[`onalert`](#webpage-onalert) [`onCallback`](#webpage-onCallback) [`onClosing`](#webpage-onClosing) 
+[`onAlert`](#webpage-onAlert) [`onCallback`](#webpage-onCallback) [`onClosing`](#webpage-onClosing) 
 [`onConfirm`](#webpage-onConfirm) [`onConsoleMessage`](#webpage-onConsoleMessage) [`onError`](#webpage-onError) 
 [`onFilePicker`](#webpage-onFilePicker) [`onInitialized`](#webpage-onInitialized) [`onLoadFinished`](#webpage-onLoadFinished) 
 [`onLoadStarted`](#webpage-onLoadStarted) [`onNavigationRequested`](#webpage-onNavigationRequested) [`onPageCreated`](#webpage-onPageCreated) 
