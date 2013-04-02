@@ -1,6 +1,6 @@
 _**This is a living document. As the codebase is updated, we hope to keep this document updated as well. Unless otherwise stated, this document currently applies to the latest PhantomJS release:** PhantomJS 1.8.0_
 
-**Note:** This page serves as a reference. To learn step-by-step on how to use PhantomJS, please refer to the [[Quick Start guide|Quick Start]].
+**Note:** This page serves as a reference. To learn step-by-step on how to use PhantomJS, please refer to the [Quick Start guide](Quick Start).
 
 Assuming PhantomJS is [built](http://phantomjs.org/build.html) and its executable is place somewhere in the PATH, it can be invoked as follows:
     `phantomjs [options] somescript.js [arg1 [arg2 [...]]]`
@@ -54,7 +54,7 @@ The contents of `config.json` should be a standalone JavaScript object. Keys are
 
 <a name="phantom" />
 ## Object: `phantom` ##
-[[See dedicated page |API-Reference-phantom]]
+[See dedicated page](API-Reference-phantom)
 
 
 
