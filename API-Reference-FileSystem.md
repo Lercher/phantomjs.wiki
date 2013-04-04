@@ -52,7 +52,7 @@ Read-only. The current working directory.
 #### File Functions ####
  * `open(path, mode)`: Returns a `stream` object representing the stream interface to the specified file (`mode` can be `'r'` for read, `'w'` for write, `'a'` for append, `'rb'` for binary read or `'wb'` for binary write).
  * `read(path)`: Returns the entire content of a file.
- * `write(path, content, mode)`: Writes content to a file (`mode` can be `'w'` for write or `'a'` for append, `'rb'` for binary read or `'wb'` for binary write).
+ * `write(path, content, mode)`: Writes content to a file (`mode` can be `'w'` for write, `'a'` for append or `'wb'` for binary write).
  * `size(path)`: Returns the size (in bytes) of the file specified by the `path`.
  * `remove(path)`: Removes the file specified by the `path`.
  * `copy(source, destination)`: Copies a file to another.
