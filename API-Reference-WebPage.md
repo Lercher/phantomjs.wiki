@@ -33,7 +33,7 @@ var page = new WebPage();
 [`addCookie()`](#webpage-addCookie) [`childFramesCount()`](#webpage-childFramesCount) [`childFramesName()`](#webpage-childFramesName) 
 [`clearCookies()`](#webpage-clearCookies) [`close()`](#webpage-close) [`currentFrameName()`](#webpage-currentFrameName) 
 [`deleteCookie()`](#webpage-deleteCookie) [`evaluateJavascript()`](#webpage-evaluateJavascript) [`evaluate()`](#webpage-evaluate) 
-[`evaluateASync()`](#webpage-evaluateASync) [`getPage()`](#webpage-getPage) [`go()`](#webpage-go) 
+[`evaluateAsync()`](#webpage-evaluateAsync) [`getPage()`](#webpage-getPage) [`go()`](#webpage-go) 
 [`goBack()`](#webpage-goBack) [`goForward()`](#webpage-goForward) [`includeJs()`](#webpage-includeJs) 
 [`injectJs()`](#webpage-injectJs) [`open()`](#webpage-open) [`openUrl()`](#webpage-openUrl) 
 [`release()`](#webpage-release) [`reload()`](#webpage-reload) [`render()`](#webpage-render) 
