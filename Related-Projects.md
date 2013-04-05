@@ -2,7 +2,7 @@
 ## In the Family ##
 The following projects are based on PhantomJS. They provide extra functionalities.
 
- * [Casper.js](https://casperjs.org) is useful to build scripted navigation and testing.
+ * [Casper.js](http://casperjs.org) is useful to build scripted navigation and testing.
 
  * [Ghostbuster](https://github.com/joshbuddy/ghostbuster) simplifies the testing setup with more convenient wrappers.
 
