@@ -40,6 +40,7 @@ Several page capture projects utilizing PhantomJS:
 
  * [screenshot-webservice](https://github.com/gre/screenshot-webservice) (uses Play2).
 
+ * [grabshot](https://github.com/bjeanes/grabshot), a simple Sinatra-based API to take screenshots and respond asynchronously to a provided callback URL.
 
 <a id="tools" />
 ## Tools ##
