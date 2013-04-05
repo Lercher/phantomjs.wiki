@@ -64,6 +64,7 @@ Read-only. The current working directory.
 A `stream` object returned from the `fs.open` function has the following methods:
  * `read()`: Returns the content of the stream.
  * `readLine()`: Reads only a line from the stream and return it.
+ * `atEnd()`: returns true if the end of the file was reached.
  * `write(data)`: Writes the string to the stream.
  * `writeLine(data)`: Writes the data as a line to the stream.
  * `flush()`: Flushes all pending input/output.
