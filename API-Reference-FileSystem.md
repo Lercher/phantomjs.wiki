@@ -67,5 +67,6 @@ A `stream` object returned from the `fs.open` function has the following methods
  * `atEnd()`: returns true if the end of the file was reached.
  * `write(data)`: Writes the string to the stream.
  * `writeLine(data)`: Writes the data as a line to the stream.
+ * `seek(pos)`: moves to a certain position into a stream.
  * `flush()`: Flushes all pending input/output.
  * `close()`: Completes the stream operation.
