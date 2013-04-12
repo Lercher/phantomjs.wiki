@@ -12,9 +12,9 @@ page.open('http://github.com/', function () {
 
 To run this example create a new file called 'github.js' which is in the same directory as the phantomjs.exe file. Copy and paste the above code into the github.js file. Now at the command line, in the same directory as the phantomjs.exe and the new github.js file run the code below:
 
-....
+
 phantomjs github.js
-....
+
 
 Beside PNG format, PhantomJS supports JPEG, GIF, and PDF.
 
