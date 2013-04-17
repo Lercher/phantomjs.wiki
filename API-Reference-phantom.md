@@ -11,13 +11,13 @@ The interface with various PhantomJS functionalities is carried out using a new 
 
 <a name="phantom-args" />
 #### `args` {String[]} ####
-**Stability:** _DEPRECATED_ - Use [`system.args`](#system-args) from the [System module](#system-module)  
+**Stability:** _DEPRECATED_ - Use [`system.args`](API-Reference-system#wiki-system-args) from the [System module](API-Reference-system)  
 Read-only. An array of the arguments passed to the script.
 
 <a name="phantom-cookies" />
 #### `cookies` {[Cookie](#cookie)[]} ####
 **Introduced:** PhantomJS 1.7  
-Get or set [Cookies](#cookie) for any domain (though, for setting, use of [`phantom.addCookie`](#phantom-addCookie) is preferred). These Cookies are stored in the CookieJar and will be supplied when opening pertinent WebPages. This array will be pre-populated by any existing Cookie data stored in the cookie file specified in the PhantomJS [startup config/command-line options](#command-line-options), if any.
+Get or set [Cookies](#cookie) for any domain (though, for setting, use of [`phantom.addCookie`](#phantom-addCookie) is preferred). These Cookies are stored in the CookieJar and will be supplied when opening pertinent WebPages. This array will be pre-populated by any existing Cookie data stored in the cookie file specified in the PhantomJS [startup config/command-line options](API-Reference#command-line-options), if any.
 
 <a name="phantom-cookiesEnabled" />
 #### `cookiesEnabled` {Boolean} ####
@@ -30,7 +30,7 @@ This property stores the path which is used by [`injectJs`](#phantom-injectJs) f
 
 <a name="phantom-scriptName" />
 #### `scriptName` {String} ####
-**Stability:** _DEPRECATED_ - Use [`system.args[0]`](#system-args) from the [System module](#system-module)  
+**Stability:** _DEPRECATED_ - Use [`system.args[0]`](API-Reference-system#wiki-system-args) from the [System module](API-Reference-system)  
 Read-only. The name of the invoked script file.
 
 <a name="phantom-version" />
@@ -63,7 +63,7 @@ Delete all [Cookies](#cookie) in the CookieJar. See [`phantom.cookies`](#phantom
 <a name="phantom-deleteCookie" />
 #### `deleteCookie(cookieName)` {Boolean} ####
 **Introduced:** PhantomJS 1.7  
-Delete any [Cookies](#cookie) in the CookieJar with a '`name'` property matching `cookieName`. Returns `true` if successfully deleted, otherwise `false`. See [`phantom.cookies`](#phantom-cookies) for more information on the CookieJar.
+Delete any [Cookies](API-Reference#wiki-cookie) in the CookieJar with a '`name'` property matching `cookieName`. Returns `true` if successfully deleted, otherwise `false`. See [`phantom.cookies`](#phantom-cookies) for more information on the CookieJar.
 
 Example:
 ```js
@@ -86,7 +86,7 @@ Injects external script code from the specified file into the Phantom outer spac
 <a name="phantom-onError" />
 #### `onError` ####
 **Introduced:** PhantomJS 1.5  
-This callback is invoked when there is a JavaScript execution error _not_ caught by a [`WebPage#onError`](#webpage-onError) handler. This is the closest it gets to having a global error handler in PhantomJS, and so it is a best practice to set this `onError` handler up in order to catch any unexpected problems. The arguments passed to the callback are the error message and the stack trace [as an Array].
+This callback is invoked when there is a JavaScript execution error _not_ caught by a [`WebPage#onError`](API-Reference-WebPage#wiki-webpage-onError) handler. This is the closest it gets to having a global error handler in PhantomJS, and so it is a best practice to set this `onError` handler up in order to catch any unexpected problems. The arguments passed to the callback are the error message and the stack trace [as an Array].
 
 Example:
 ```js
