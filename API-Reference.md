@@ -27,6 +27,7 @@ Supported command-line options are:
  *  `--remote-debugger-autorun` runs the script in the debugger immediately: 'yes' or 'no' (default)      
  * `--proxy=address:port` specifies the proxy server to use (e.g. `--proxy=192.168.1.42:8080`).
  * `--proxy-type=[http|socks5|none]` specifies the type of the proxy server (default is `http`).
+ * `--proxy-auth` specifies the authentication information for the proxy, e.g. `--proxy-auth=username:password`).
  * `--script-encoding=encoding` sets the encoding used for the starting script (default is `utf8`).
  * `--ssl-protocol=[sslv3|sslv2|tlsv1|any']` sets the SSL protocol for secure connections (default is `SSLv3`).
  * `--web-security=[true|false]` enables web security and forbids cross-domain XHR (default is `true`). Also accepted: `[yes|no]`.
