@@ -32,7 +32,7 @@ var page = new WebPage();
 
 [`addCookie()`](#webpage-addCookie) [`childFramesCount()`](#webpage-childFramesCount) [`childFramesName()`](#webpage-childFramesName) 
 [`clearCookies()`](#webpage-clearCookies) [`close()`](#webpage-close) [`currentFrameName()`](#webpage-currentFrameName) 
-[`deleteCookie()`](#webpage-deleteCookie) [`evaluateJavascript()`](#webpage-evaluateJavascript) [`evaluate()`](#webpage-evaluate) 
+[`deleteCookie()`](#webpage-deleteCookie) [`evaluateJavaScript()`](#webpage-evaluateJavaScript) [`evaluate()`](#webpage-evaluate) 
 [`evaluateAsync()`](#webpage-evaluateAsync) [`getPage()`](#webpage-getPage) [`go()`](#webpage-go) 
 [`goBack()`](#webpage-goBack) [`goForward()`](#webpage-goForward) [`includeJs()`](#webpage-includeJs) 
 [`injectJs()`](#webpage-injectJs) [`open()`](#webpage-open) [`openUrl()`](#webpage-openUrl) 
@@ -359,8 +359,8 @@ functions, DOM nodes, etc. will _not_ work!
 #### `evaluateAsync(function)` {void} ####
 Evaluates the given function in the context of the web page without blocking the current execution. The function returns immediately and there is no return value. This is useful to run some script asynchronously.
 
-<a name="webpage-evaluateJavascript" />
-#### `evaluateJavascript(str)` ####
+<a name="webpage-evaluateJavaScript" />
+#### `evaluateJavaScript(str)` ####
 
 <a name="webpage-getPage" />
 #### `getPage(windowName)` ####
