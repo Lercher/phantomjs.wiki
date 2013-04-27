@@ -30,6 +30,7 @@ Supported command-line options are:
  * `--proxy-auth` specifies the authentication information for the proxy, e.g. `--proxy-auth=username:password`).
  * `--script-encoding=encoding` sets the encoding used for the starting script (default is `utf8`).
  * `--ssl-protocol=[sslv3|sslv2|tlsv1|any']` sets the SSL protocol for secure connections (default is `SSLv3`).
+ * `--ssl-certificates-path=<val>` Sets the location for custom CA certificates (if none set, uses system default).
  * `--web-security=[true|false]` enables web security and forbids cross-domain XHR (default is `true`). Also accepted: `[yes|no]`.
  * `--webdriver` starts in 'Remote WebDriver mode' (embedded GhostDriver): '[[<IP>:]<PORT>]' (default '127.0.0.1:8910')
  * `--webdriver-selenium-grid-hub` URL to the Selenium Grid HUB: 'URL_TO_HUB' (default 'none') (NOTE: works only together with '--webdriver')
