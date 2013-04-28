@@ -59,17 +59,17 @@ Several page capture projects utilizing PhantomJS:
 
  * [Guard PhantomJS](https://github.com/carhartl/guard-phantomjs) automatically runs PhantomJS using Guard.
 
- * [phantom-proxy](https://github.com/sheebz/phantom-proxy) provides a proxy interface for PhantomJS which runs inside of node.
+ * [phantomjs-node](https://github.com/sgentle/phantomjs-node) provides PhantomJS bridge for Node.js applications.
 
- * [node-phantom](https://github.com/alexscheelmeyer/node-phantom) is a bridge between PhantomJS and Node.js. **currently unmaintained, suggest phantom-proxy**
+ * [node-phantom](https://github.com/alexscheelmeyer/node-phantom) is a bridge between PhantomJS and Node.js.
+
+ * [phantom-proxy](https://github.com/sheebz/phantom-proxy) provides a proxy interface for PhantomJS which runs inside of node.
 
  * [phantomas](https://github.com/macbre/phantomas) is a web-performance metrics and hints generation tool.
 
  * [PhantomCSS](https://github.com/Huddle/PhantomCSS) enables automated visual regression testing.
 
  * ["phantomjs"](https://github.com/Obvious/phantomjs) is a Node.js module to download/install PhantomJS and provide its executable path (and that's all). Used by Grunt in [grunt-lib-phantomjs](https://github.com/gruntjs/grunt-lib-phantomjs) for higher-level use in [grunt-contrib-qunit](https://github.com/gruntjs/grunt-contrib-qunit), etc.
-
- * [phantomjs-node](https://github.com/sgentle/phantomjs-node) provides PhantomJS bridge for Node.js applications. **currently unmaintained, suggest phantom-proxy**
 
  * [PhantomLint](https://github.com/arthurakay/LintRoller/tree/v1.3.0) uses PhantomJS to run JSLint on JavaScript application code.
 
