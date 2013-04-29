@@ -7,6 +7,9 @@
 Getting Started with GhostDriver and PhantomJs (Manoj Kumar, Mar 25, 2013)<br/>
 http://assertselenium.com/2013/03/25/getting-started-with-ghostdriver-phantomjs/
 
+How to configure WebDriver in Grails for your Geb Tests (Tomás Lin, Mar 18, 2013)
+http://fbflex.wordpress.com/2013/03/18/how-to-configure-webdriver-in-grails-for-your-geb-tests/
+
 Headless Functional Testing with Selenium and PhantomJS (Denis Sokolov, Mar 5, 2013)<br/>
 http://net.tutsplus.com/tutorials/javascript-ajax/headless-functional-testing-with-selenium-and-phantomjs/
 
