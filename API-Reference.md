@@ -93,6 +93,6 @@ phantom.addCookie({
     'path':     '/foo',
     'httponly': true,
     'secure':   false,
-    'expires':  (new Date()).getTime() + 3600   /* <- expires in 1 hour */
+    'expires':  (new Date()).getTime() + (1000 * 60 * 60)   /* <-- expires in 1 hour */
 });
 ```
