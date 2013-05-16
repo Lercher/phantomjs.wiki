@@ -7,7 +7,7 @@ _**This is a living document. As the codebase is updated, we hope to keep this d
 ## Module: WebServer ##
 **Stability:** _EXPERIMENTAL_  
 **Introduced:** PhantomJS 1.4  
-Using an embedded web server module called [Mongoose](http://code.google.com/p/mongoose/), PhantomJS script can start a web server. This is intended for ease of communication between PhantomJS scripts and the outside world and is _not_ recommended for use as a general production server.
+Using an embedded web server module called [Mongoose](http://code.google.com/p/mongoose/), PhantomJS script can start a web server. This is intended for ease of communication between PhantomJS scripts and the outside world and is _not_ recommended for use as a general production server. There is currently a limit of **10** concurrent requests; any other requests will be queued up.
 
 Here is a simple example that always gives the same response regardless of the request:
 ```js
