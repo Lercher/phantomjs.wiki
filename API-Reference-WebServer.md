@@ -30,6 +30,13 @@ var service = server.listen('127.0.0.1:8080', function(request, response) {
 ```
 The value returned by `server.listen()` is a boolean: true if the server is launched.
 
+An optional object `opts` can be passed between the IP/port and the callback:
+
+```js
+var service = server.listen(8080, { 'keepAlive': true }, function(request, response) { ... });
+```
+Currently, the only supported option is `keepAlive`. If set to `true`, the webserver will support keep-alive connections. Note: servers that have keep-alive enabled **must** set a proper Content-Length header in their responses, otherwise clients will not know when the response is finished; additionally, `response.close()` must be called. See examples/serverkeepalive.js for more information.
+
 The `server` object contains these functions:
  * `close()` : close the server
  * `port` : the port on which the server listen requests (readonly)
