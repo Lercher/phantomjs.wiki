@@ -18,6 +18,7 @@ The following projects are based on PhantomJS. They provide extra functionalitie
 
  * [WebSpecter](https://github.com/jgonera/webspecter) is a BDD-style acceptance test framework for web applications.
 
+ * [conjure](https://github.com/codeactual/conjure) lets you write CasperJS tests in BDD-style modules and run them with variable concurrency. Also provides additional stack tracing, helpers and module bootstrapping.
 
 <a id="screenshot-utilities" />
 ## Screenshot Utilities ##
