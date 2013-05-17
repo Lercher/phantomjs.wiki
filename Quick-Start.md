@@ -27,7 +27,7 @@ It is **very important** to call `phantom.exit` at some point in the script, oth
 
 A web page can be loaded, analyzed, and rendered by creating a web page object.
 
-The following script demonstrates the simplest use of page object. It loads Google homepage and then save it as an image, `google.png`.
+The following script demonstrates the simplest use of page object. It loads Google homepage and then saves it as an image, `google.png`.
 
 ```
 var page = require('webpage').create();
