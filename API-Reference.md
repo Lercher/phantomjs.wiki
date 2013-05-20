@@ -67,6 +67,7 @@ The Module API is modeled after [CommonJS Modules](http://wiki.commonjs.org/wiki
  * [system](API-Reference-System)
  * [fs](API-Reference-FileSystem)
  * [webserver](API-Reference-WebServer)
+ * [child_process](API-Reference-ChildProcess)
 
 As of PhantomJS 1.7, however, users can reference their own modules from the file system using [`require`](#require) as well.
 
