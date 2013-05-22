@@ -4,6 +4,12 @@
 
 ## 2013
 
+Putting the Flash back in PhantomJS (Ryan Bridges, May 21, 2013)<br />
+http://www.ryanbridges.org/2013/05/21/putting-the-flash-back-in-phantomjs/
+
+How to setup a completely headless browser with Flash support on your linux server (Nikolay Matsievsky, Apr 3, 2013)<br />
+http://blog.webogroup.com/2013/04/how-to-setup-completely-headless.html
+
 Javascript Code Coverage with PhantomJS, Jasmine, and JSCover (John Ryding, Mar 31, 2013)<br/>
 http://blog.johnryding.com/post/46757192364/javascript-code-coverage-with-phantomjs-jasmine-and
 
