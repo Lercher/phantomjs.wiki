@@ -92,7 +92,7 @@ Example:
 ```js
 phantom.onError = function(msg, trace) {
     var msgStack = ['PHANTOM ERROR: ' + msg];
-    if (trace) {
+    if (trace && trace.length) {
         msgStack.push('TRACE:');
         trace.forEach(function(t) {
             msgStack.push(' -> ' + (t.file || t.sourceURL) + ': ' + t.line + (t.function ? ' (in function ' + t.function + ')' : ''));
