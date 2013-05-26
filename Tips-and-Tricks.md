@@ -10,16 +10,3 @@ page.evaluate(function() {
 });
 ```
 Make sure this is executed before caling render() function of the web page.
-
-### Access to standard stream
-
-This is possible using the Filesystem API.
-
-An example to write directly to standard output:
-
-```javascript
-var fs = require("fs"); 
-fs.write("/dev/stdout", "Hello, world!", "w");
-```
-
-Caveat: it may not work on Windows.
