@@ -85,6 +85,8 @@ page.clipRect = { top: 14, left: 3, width: 400, height: 300 };
 #### `content` {string} ####
 This property stores the content of the web page (main frame), enclosed in an HTML/XML element. Setting the property will effectively reload the web page with the new content.
 
+See also [`plainText`](#webpage-plainText) to get the content without any HTML tags.
+
 <a name="webpage-cookies" />
 #### `cookies` {[Cookie](#cookie)[]} ####
 Get or set [Cookies](#cookie) visible to the current URL (though, for setting, use of [`WebPage#addCookie`](#webpage-addCookie) is preferred). This array will be pre-populated by any existing Cookie data visible to this URL that is stored in the CookieJar, if any. See [`phantom.cookies`](#phantom-cookies) for more information on the CookieJar.
@@ -206,6 +208,8 @@ page.paperSize = { width: '5in', height: '7in', border: '20px' };
 <a name="webpage-plainText" />
 #### `plainText` {string} ####
 Read-only. This property stores the content of the web page (main frame) as plain text &mdash; no element tags!
+
+See also: [`content`](#webpage-content) which returns the content with element tags.
 
 <a name="webpage-scrollPosition" />
 #### `scrollPosition` {object} ####
