@@ -771,6 +771,7 @@ The `networkRequest` object contains these functions:
 
  * `abort()`: aborts the current network request. Aborting the current network request will invoke ([`onResourceError`](#webpage-onResourceError)) callback.
  * `changeUrl(url)`: changes the current URL of the network request.
+ * `setHeader(key, value)`
 
 <a name="webpage-onResourceReceived" />
 #### `onResourceReceived` ####
