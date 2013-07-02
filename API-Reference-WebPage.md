@@ -399,12 +399,27 @@ Injects external script code from the specified file into the page (like [`WebPa
 
 <a name="webpage-open" />
 #### `open(url, callback)` {void} ####
+#### `open(url, method, callback)` {void} ####
 #### `open(url, method, data, callback)` {void} ####
 Opens the `url` and loads it to the page. Once the page is loaded, the optional `callback` is called using [`WebPage#onLoadFinished`](#webpage-onLoadFinished), and also provides the page status to the function (`'success'` or `'fail'`).
 
 Example:
 ```js
 page.open('http://www.google.com/', function(status) {
+    console.log('Status: ' + status);
+    // Do other things here...
+});
+```
+
+As of PhantomJS 1.2, the open function can be used to request a URL with methods other than GET. This syntax also includes the ability to specify data to be sent with the request. In the following example, we make a request using the POST method, and include some basic data.
+
+Example:
+```js
+var data = {
+    'user': 'username',
+    'password': 'password'
+};
+page.open('http://www.google.com/', 'POST', data, function(status) {
     console.log('Status: ' + status);
     // Do other things here...
 });
