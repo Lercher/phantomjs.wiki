@@ -399,6 +399,7 @@ Injects external script code from the specified file into the page (like [`WebPa
 
 <a name="webpage-open" />
 #### `open(url, callback)` {void} ####
+#### `open(url, method, data, callback)` {void} ####
 Opens the `url` and loads it to the page. Once the page is loaded, the optional `callback` is called using [`WebPage#onLoadFinished`](#webpage-onLoadFinished), and also provides the page status to the function (`'success'` or `'fail'`).
 
 Example:
