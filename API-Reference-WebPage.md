@@ -49,7 +49,7 @@ var page = new WebPage();
 [`onConfirm`](#webpage-onConfirm) [`onConsoleMessage`](#webpage-onConsoleMessage) [`onError`](#webpage-onError) 
 [`onFilePicker`](#webpage-onFilePicker) [`onInitialized`](#webpage-onInitialized) [`onLoadFinished`](#webpage-onLoadFinished) 
 [`onLoadStarted`](#webpage-onLoadStarted) [`onNavigationRequested`](#webpage-onNavigationRequested) [`onPageCreated`](#webpage-onPageCreated) 
-[`onPrompt`](#webpage-onPrompt) [`onResourceRequested`](#webpage-onResourceRequested) [`onResourceReceived`](#webpage-onResourceReceived) 
+[`onPrompt`](#webpage-onPrompt) [`onResourceRequested`](#webpage-onResourceRequested) [`onResourceReceived`](#webpage-onResourceReceived) [`onResourceError`](#webpage-onResourceError)
 [`onUrlChanged`](#webpage-onUrlChanged)
 
 Internal methods to trigger callbacks :
