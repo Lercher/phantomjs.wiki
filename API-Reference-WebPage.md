@@ -89,7 +89,7 @@ See also [`plainText`](#webpage-plainText) to get the content without any HTML t
 
 <a name="webpage-cookies" />
 #### `cookies` [[Cookies](https://github.com/ariya/phantomjs/wiki/API-Reference#cookie-object)] ####
-Get or set [Cookies](https://github.com/ariya/phantomjs/wiki/API-Reference#cookie-object) visible to the current URL (though, for setting, use of [`WebPage#addCookie`](#webpage-addCookie) is preferred). This array will be pre-populated by any existing Cookie data visible to this URL that is stored in the CookieJar, if any. See [`phantom.cookies`](#phantom-cookies) for more information on the CookieJar.
+Get or set [Cookies](https://github.com/ariya/phantomjs/wiki/API-Reference#cookie-object) visible to the current URL (though, for setting, use of [`WebPage#addCookie`](#webpage-addCookie) is preferred). This array will be pre-populated by any existing Cookie data visible to this URL that is stored in the CookieJar, if any. See [`phantom.cookies`](https://github.com/ariya/phantomjs/wiki/API-Reference-phantom#wiki-phantom-cookies) for more information on the CookieJar.
 
 <a name="webpage-customHeaders" />
 #### `customHeaders` {object} ####
