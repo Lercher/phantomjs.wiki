@@ -88,8 +88,8 @@ This property stores the content of the web page (main frame), enclosed in an HT
 See also [`plainText`](#webpage-plainText) to get the content without any HTML tags.
 
 <a name="webpage-cookies" />
-#### `cookies` {[Cookie](#cookie)[]} ####
-Get or set [Cookies](#cookie) visible to the current URL (though, for setting, use of [`WebPage#addCookie`](#webpage-addCookie) is preferred). This array will be pre-populated by any existing Cookie data visible to this URL that is stored in the CookieJar, if any. See [`phantom.cookies`](#phantom-cookies) for more information on the CookieJar.
+#### `cookies` [[Cookies](https://github.com/ariya/phantomjs/wiki/API-Reference#cookie-object)] ####
+Get or set [Cookies](https://github.com/ariya/phantomjs/wiki/API-Reference#cookie-object) visible to the current URL (though, for setting, use of [`WebPage#addCookie`](#webpage-addCookie) is preferred). This array will be pre-populated by any existing Cookie data visible to this URL that is stored in the CookieJar, if any. See [`phantom.cookies`](#phantom-cookies) for more information on the CookieJar.
 
 <a name="webpage-customHeaders" />
 #### `customHeaders` {object} ####
@@ -279,9 +279,9 @@ page.render('capture.png');
 ### Functions ###
 
 <a name="webpage-addCookie" />
-#### `addCookie([Cookie](#cookie))` {boolean} ####
+#### `addCookie(Cookie)` {boolean} ####
 **Introduced:** PhantomJS 1.7  
-Add a [Cookie](#cookie) to the page.  If the domains do not match, the Cookie will be ignored/rejected. Returns `true` if successfully added, otherwise `false`.
+Add a [Cookies](https://github.com/ariya/phantomjs/wiki/API-Reference#cookie-object) to the page.  If the domains do not match, the Cookie will be ignored/rejected. Returns `true` if successfully added, otherwise `false`.
 
 Example:
 ```js
