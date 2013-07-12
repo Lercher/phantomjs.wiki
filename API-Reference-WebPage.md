@@ -838,12 +838,13 @@ the `resourceError` metadata object.
 Example:
 ```js
 page.onResourceError = function(resourceError) {
-    console.log('Unable to load resource (URL:' + resourceError.url + ')');
+    console.log('Unable to load resource (#' + resourceError.id + 'URL:' + resourceError.url + ')');
     console.log('Error code: ' + resourceError.errorCode + '. Description: ' + resourceError.errorString);
 };
 ```
 The `resourceError` metadata object contains these properties:
 
+ * `id`: the number of the request
  * `url`: the resource url
  * `errorCode`: the error code 
  * `errorString`: the error description
