@@ -286,8 +286,9 @@ Add a [Cookies](https://github.com/ariya/phantomjs/wiki/API-Reference#cookie-obj
 Example:
 ```js
 page.addCookie({
-    'name': 'Added-Cookie-Name',
-    'value': 'Added-Cookie-Value'
+    'name'  : 'Added-Cookie-Name',
+    'value' : 'Added-Cookie-Value'
+    'domain': 'Added-Cookie-Domain'
 });
 ```
 
