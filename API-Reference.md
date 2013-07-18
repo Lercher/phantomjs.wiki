@@ -83,7 +83,7 @@ Awesome.do();
 # Appendix #
 <a name="cookie" />
 ## `Cookie` {Object} ##
-Various methods in the [`phantom`](#phantom) object, as well as in [`WebPage`](API-Reference-WebPage) instances, utilize `Cookie` objects. These are best created via object literals.
+Various methods in the [`phantom`](#phantom) object, as well as in [`WebPage`](API-Reference-WebPage) instances, utilize [`phantom.cookies`](https://github.com/ariya/phantomjs/wiki/API-Reference-phantom#wiki-phantom-cookies) objects. These are best created via object literals.
 
 For example:
 ```js
