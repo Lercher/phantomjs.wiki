@@ -80,6 +80,9 @@ Several page capture projects utilizing PhantomJS:
 
  * [PhantomXHR](https://github.com/Huddle/PhantomXHR) isolates UI from server API for fast automated UI testing.
 
+
+ * [Screen](https://github.com/microweber/screen) A PHP interface to Phantom JS to make website screenshots.
+
  * [shortcut.io](https://github.com/hukl/shortcut.io) uses PhantomJS to generate the screenshot of the bookmarked web sites.
 
  * [Slippy](https://github.com/Seldaek/slippy) uses PhantomJS to convert HTML presentations into PDFs that can be e.g. uploaded to SlideShare.
