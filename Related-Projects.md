@@ -45,7 +45,7 @@ Several page capture projects utilizing PhantomJS:
 
  * [grabshot](https://github.com/bjeanes/grabshot), a simple Sinatra-based API to take screenshots and respond asynchronously to a provided callback URL.
 
- * [PHP Screen](https://github.com/microweber/screen) A PHP interface to Phantom JS to make website screenshots.
+ * [PHP Screen](https://github.com/microweber/screen) a PHP interface to Phantom JS to make website screenshots.
 
 <a id="tools" />
 ## Tools ##
