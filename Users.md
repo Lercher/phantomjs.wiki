@@ -55,3 +55,5 @@ The following open-source projects are using PhantomJS as part of the testing wo
 [KodeCRM](http://www.kodecrm.com) uses PhantomJS to run QUnit tests on commandline
 
 [wtcss](http://css.benjaminbenben.com) uses PhantomJS to find where selectors match on a page
+
+[Shopetti](https://www.shopetti.com) uses PhantomJS with Node.JS to generate price monitoring and sales alerts on different brands.
