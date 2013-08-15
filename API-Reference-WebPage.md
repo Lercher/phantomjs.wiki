@@ -39,7 +39,7 @@ var page = new WebPage();
 [`release()`](#webpage-release) [`reload()`](#webpage-reload) [`render()`](#webpage-render) 
 [`renderBase64()`](#webpage-renderBase64) [`sendEvent()`](#webpage-sendEvent) 
 [`setContent()`](#webpage-setContent) [`stop()`](#webpage-stop) [`switchToFocusedFrame()`](#webpage-switchToFocusedFrame) 
-[`switchToFrame()`](#webpage-switchToFrame) [`switchToFrame()`](#webpage-switchToFrame) [`switchToChildFrame()`](#webpage-switchToChildFrame) 
+[`switchToFrame()`](#webpage-switchToFrame) [`switchToChildFrame()`](#webpage-switchToChildFrame) 
 [`switchToMainFrame()`](#webpage-switchToMainFrame)
 [`switchToParentFrame()`](#webpage-switchToParentFrame) [`uploadFile()`](#webpage-uploadFile)
 
