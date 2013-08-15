@@ -40,7 +40,7 @@ var page = new WebPage();
 [`renderBase64()`](#webpage-renderBase64) [`sendEvent()`](#webpage-sendEvent) 
 [`setContent()`](#webpage-setContent) [`stop()`](#webpage-stop) [`switchToFocusedFrame()`](#webpage-switchToFocusedFrame) 
 [`switchToFrame()`](#webpage-switchToFrame) [`switchToFrame()`](#webpage-switchToFrame) [`switchToChildFrame()`](#webpage-switchToChildFrame) 
-[`switchToChildFrame()`](#webpage-switchToChildFrame) [`switchToMainFrame()`](#webpage-switchToMainFrame)
+[`switchToMainFrame()`](#webpage-switchToMainFrame)
 [`switchToParentFrame()`](#webpage-switchToParentFrame) [`uploadFile()`](#webpage-uploadFile)
 
 ### Callbacks list ###
