@@ -4,6 +4,9 @@
 
 ## 2013
 
+Parsing PDFs at Scale with Node.js, PDF.js, and Lunr.js<br />
+http://www.garysieling.com/blog/parsing-pdfs-at-scale-with-node-js-pdf-js-and-lunr-js
+
 Putting the Flash back in PhantomJS (Ryan Bridges, May 21, 2013)<br />
 http://www.ryanbridges.org/2013/05/21/putting-the-flash-back-in-phantomjs/
 
