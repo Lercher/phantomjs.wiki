@@ -12,7 +12,7 @@ There are multiple ways to handle inter-process communication between PhantomJS 
   * GET/POST data to a server endpoint
   * GET/POST data to a server endpoint, parse resulting JSON/XML/HTML/etc.
   * Create a XMLHttpRequest object and use it as you would in a normal web page
-  * Cross-domain requests are restricted by default (PhantomJS code is considered to be in file:// scope). Use Access-Control-Allow-Origin on your server to enable access.
+  * Cross-domain requests are restricted by default (PhantomJS code is considered to be in file:// scope). Use [Access-Control-Allow-Origin](http://www.w3.org/TR/cors/#access-control-allow-origin-response-header) on your server to enable access.
 
 * incoming HTTP requests (server). Use the [[API Reference WebServer]] webserver module 
 * route PhantomJS traffic through an HTTPS proxy like mitmproxy/libmproxy
