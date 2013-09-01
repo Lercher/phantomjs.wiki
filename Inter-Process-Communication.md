@@ -2,7 +2,7 @@ There are multiple ways to handle inter-process communication between PhantomJS 
 
 ## File I/O
 
-* files
+* [files](API-Reference-FileSystem)
 * sockets (is there a general-purpose way to open a socket in PhantomJS? If so, we need a link here. Maybe there is not as of 1.9.0)
 * named pipes
 
