@@ -20,7 +20,7 @@ There are multiple ways to handle inter-process communication between PhantomJS 
 ## Websockets inside a WebPage context
 
 * [hixie-76](http://tools.ietf.org/html/draft-hixie-thewebsocketprotocol-76) websockets only
-* PhantomJS 2.x will eventually get a WebKit upgrade that has RFC 6455 websockets.
+* PhantomJS 2.x will eventually get a WebKit upgrade that has [RFC 6455](http://tools.ietf.org/html/rfc6455) websockets.
 
 ## stdin, stdout, and stderr
 See the [stdin-stdout-stderr.js](https://github.com/ariya/phantomjs/blob/master/examples/stdin-stdout-stderr.js) example script for details.
