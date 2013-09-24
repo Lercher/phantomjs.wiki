@@ -47,6 +47,8 @@ Several page capture projects utilizing PhantomJS:
 
  * [PHP Screen](https://github.com/microweber/screen) a PHP interface to Phantom JS to make website screenshots.
 
+ * [screenshot-service](https://github.com/arunkjn/screenshot-service) a pure phantomJS project to capture screenshot of any page with various configuration options. (does not use node.js)
+
 <a id="tools" />
 ## Tools ##
 
