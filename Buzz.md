@@ -4,6 +4,9 @@
 
 ## 2013
 
+Using PhantomJS WebServer
+http://benjaminbenben.com/2013/07/28/phantomjs-webserver/
+
 Parsing PDFs at Scale with Node.js, PDF.js, and Lunr.js<br />
 http://www.garysieling.com/blog/parsing-pdfs-at-scale-with-node-js-pdf-js-and-lunr-js
 
