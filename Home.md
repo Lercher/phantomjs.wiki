@@ -20,6 +20,7 @@ Something does not work?
 
 * [[Troubleshooting|Troubleshooting]]
 * [Frequently Asked Question](http://phantomjs.org/faq.html) (FAQ)
+* [[Support|Support]]
 
 ## Explore
 
