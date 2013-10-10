@@ -287,7 +287,7 @@ Example:
 ```js
 page.addCookie({
     'name'  : 'Added-Cookie-Name',
-    'value' : 'Added-Cookie-Value'
+    'value' : 'Added-Cookie-Value',
     'domain': 'Added-Cookie-Domain'
 });
 ```
