@@ -4,7 +4,7 @@ The following projects are based on PhantomJS. They provide extra functionalitie
 
  * [Casper.js](http://casperjs.org) is useful to build scripted navigation and testing.
 
- * [Chutzpah](http://chutzpah.codeplex.com) is a JavaSscript test runner which runs from Visual Studio, the command line, TeamCity or your favorite CI server. It can run directly on JavaScript, CoffeeScript and TypeScript files and has built in code coverage support.
+ * [Chutzpah](http://chutzpah.codeplex.com) is a JavaScript test runner which runs from Visual Studio, the command line, TeamCity or your favorite CI server. It can run directly on JavaScript, CoffeeScript and TypeScript files and has built in code coverage support.
 
  * [Ghostbuster](https://github.com/joshbuddy/ghostbuster) simplifies the testing setup with more convenient wrappers.
 
