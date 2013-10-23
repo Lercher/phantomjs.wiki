@@ -783,7 +783,6 @@ The `requestData` metadata object contains these properties:
  * `url`: the URL of the requested resource
  * `time`: Date object containing the date of the request
  * `headers`: list of http headers
- * `postData`: post data
 
 The `networkRequest` object contains these functions:
 
