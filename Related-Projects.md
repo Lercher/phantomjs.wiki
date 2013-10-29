@@ -27,13 +27,11 @@ Several page capture projects utilizing PhantomJS:
 
  * [capturejs](https://github.com/superbrothers/capturejs), a command-line tool using Node.js
 
- * [ChromaNope](http://chromanope.com/), a web tool for simulating what a website looks like to users with varying types of color blindness.
-
  * [django-screamshot](https://github.com/makinacorpus/django-screamshot) (uses Django and CasperJS).
 
  * [node-webshot](https://github.com/brenden/node-webshot) (uses Node.js).
 
- * [phantomjs-screenshots](https://github.com/hggh/phantomjs-screenshots), powers [Screener demo](http://screener.brachium-system.net).
+ * [phantomjs-screenshots](https://github.com/hggh/phantomjs-screenshots), a system for running screenshot tasks defined in JSON format.
 
  * [Screenshot](https://github.com/jegade/Screenshot) (uses Dancer).
 
