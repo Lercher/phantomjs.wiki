@@ -845,6 +845,7 @@ page.onResourceError = function(resourceError) {
 ```
 The `resourceError` metadata object contains these properties:
 
+ * `id`: the number of the request
  * `url`: the resource url
  * `errorCode`: the error code 
  * `errorString`: the error description
