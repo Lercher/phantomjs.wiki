@@ -443,14 +443,33 @@ Due to some technical limitations, the web page object might not be completely g
 
 
 <a name="webpage-render" />
-#### `render(filename)` {void} ####
-Renders the web page to an image buffer and saves it as the specified `filename`.
+#### `render(filename, options)` {void} ####
+Renders the web page to an image buffer and saves it as the specified `filename`. The special files `/dev/stdout` and `/dev/stderr` can be used here. The `options` hash is optional, and may contain these options: `format` and `quality`. 
 
-Currently, the output format is automatically set based on the file extension. Supported formats include:
+```js
+// render to file named "test.jpg" with JPEG format
+page.render("test.jpg"); 
+// render to file named "test.jpg" with PNG format. format option will override format of file extension.
+page.render("test.jpg", { format: "png" });
+// render to "test.jpg" with JPEG format and 50 quality
+page.render("test.jpg", { quality: 50 });
+// render to "test.jpg" with JPEG format and 50 quality
+page.render("test.jpg", { format: "jpg", quality: 50 });
+
+// render to stdout with PNG format. PNG is default for stdout.
+page.render("/dev/stdout");
+// render to stdout with JPEG format.
+page.render("/dev/stdout", { format: "jpg" });
+// render to stdout with JPEG format and 50 quality.
+page.render("/dev/stdout", { format: "jpg", quality: 50 });
+```
+
+The output format is determined automatically by the file extension. Supported formats  include:
  * PNG
  * GIF
  * JPEG
  * PDF
+ * And any other formats available in the QImage class.
 
 <a name="webpage-renderBase64" />
 #### `renderBase64(format)` ####
