@@ -416,10 +416,7 @@ As of PhantomJS 1.2, the open function can be used to request a URL with methods
 
 Example:
 ```js
-var data = {
-    'user': 'username',
-    'password': 'password'
-};
+var data = 'user=username&password=password';
 page.open('http://www.google.com/', 'POST', data, function(status) {
     console.log('Status: ' + status);
     // Do other things here...
