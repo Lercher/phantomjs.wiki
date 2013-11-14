@@ -205,6 +205,23 @@ Example:
 page.paperSize = { width: '5in', height: '7in', border: '20px' };
 ```
 
+A repeating page `header` and `footer` can also be added via this property, as in [this example](https://github.com/ariya/phantomjs/blob/master/examples/printheaderfooter.js):
+```js
+    page.paperSize = {
+        format: 'A4',
+        // ...
+        header: {
+            height: "1cm",
+            contents: phantom.callback(function(pageNum, numPages) {
+                if (pageNum == 1) {
+                    return "";
+                }
+                return "<h1>Header <span style='float:right'>" + pageNum + " / " + numPages + "</span></h1>";
+            })
+        }
+    }
+```
+
 <a name="webpage-plainText" />
 #### `plainText` {string} ####
 Read-only. This property stores the content of the web page (main frame) as plain text &mdash; no element tags!
