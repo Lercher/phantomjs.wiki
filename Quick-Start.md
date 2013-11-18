@@ -86,10 +86,11 @@ Here is an example to show the title of a web page:
 ```javascript
 var page = require('webpage').create();
 page.open(url, function (status) {
-    var title = page.evaluate(function () {
+    page.evaluate(function () {
         return document.title;
-    });
-    console.log('Page title is ' + title);
+    }, function(result){
+        console.log('Page title is ' + title);
+    }); 
 });
 ```
 
