@@ -347,18 +347,19 @@ page.deleteCookie('Added-Cookie-Name');
 ```
 
 <a name="webpage-evaluate" />
-#### `evaluate(function, arg1, arg2, ...)` {object} ####
+#### `evaluate(function, callback, arg1, arg2, ...)` {object} ####
 Evaluates the given function in the context of the web page. The execution is sandboxed, the web page has no access to the `phantom` object and it can't probe its own setting.
 
 Example:
 ```js
 var page = require('webpage').create();
 page.open('http://m.bing.com', function(status) {
-    var title = page.evaluate(function() {
+    page.evaluate(function() {
         return document.title;
+    }, function(title){
+        console.log(title);
+        phantom.exit();
     });
-    console.log(title);
-    phantom.exit();
 });
 ```
 
@@ -366,11 +367,12 @@ As of PhantomJS 1.6, JSON-serializable arguments can be passed to the function. 
 ```js
 var page = require('webpage').create();
 page.open('http://m.bing.com', function(status) {
-    var title = page.evaluate(function(s) {
+    page.evaluate(function(s) {
         return document.querySelector(s).innerText;
-    }, 'title');
-    console.log(title);
-    phantom.exit();
+    }, 'title', function(title){
+        console.log(title);
+        phantom.exit();
+    });
 });
 ```
 
