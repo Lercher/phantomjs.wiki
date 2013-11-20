@@ -250,6 +250,7 @@ This property stores various settings of the web page:
  * `XSSAuditingEnabled` defines whether load requests should be monitored for cross-site scripting attempts (defaults to `false`).
  * `webSecurityEnabled` defines whether web security should be
   enabled or not (defaults to `true`).
+ * `resourceTimeout` (in secs) defines the timeout after which any resource requested will stop trying and proceed with other parts of the page.
 
 **Note:** The `settings` apply only during the initial call to the [`WebPage#open`](#webpage-open) function. Subsequent modification of the `settings` object will not have any impact.
 
