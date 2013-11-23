@@ -49,7 +49,7 @@ var page = new WebPage();
 [`onConfirm`](#webpage-onConfirm) [`onConsoleMessage`](#webpage-onConsoleMessage) [`onError`](#webpage-onError) 
 [`onFilePicker`](#webpage-onFilePicker) [`onInitialized`](#webpage-onInitialized) [`onLoadFinished`](#webpage-onLoadFinished) 
 [`onLoadStarted`](#webpage-onLoadStarted) [`onNavigationRequested`](#webpage-onNavigationRequested) [`onPageCreated`](#webpage-onPageCreated) 
-[`onPrompt`](#webpage-onPrompt) [`onResourceRequested`](#webpage-onResourceRequested) [`onResourceReceived`](#webpage-onResourceReceived) [`onResourceError`](#webpage-onResourceError)
+[`onPrompt`](#webpage-onPrompt) [`onResourceRequested`](#webpage-onResourceRequested) [`onResourceReceived`](#webpage-onResourceReceived) [`onResourceTimeout`](#webpage-onResourceTimeout) [`onResourceError`](#webpage-onResourceError)
 [`onUrlChanged`](#webpage-onUrlChanged)
 
 Internal methods to trigger callbacks :
@@ -250,7 +250,7 @@ This property stores various settings of the web page:
  * `XSSAuditingEnabled` defines whether load requests should be monitored for cross-site scripting attempts (defaults to `false`).
  * `webSecurityEnabled` defines whether web security should be
   enabled or not (defaults to `true`).
- * `resourceTimeout` (in secs) defines the timeout after which any resource requested will stop trying and proceed with other parts of the page.
+ * `resourceTimeout` (in milli-secs) defines the timeout after which any resource requested will stop trying and proceed with other parts of the page. [`onResourceTimeout`](#webpage-onResourceTimeout) callback will be called on timeout.
 
 **Note:** The `settings` apply only during the initial call to the [`WebPage#open`](#webpage-open) function. Subsequent modification of the `settings` object will not have any impact.
 
@@ -851,6 +851,27 @@ The `response` metadata object contains these properties:
  * `stage`: "start", "end" (FIXME: other value for intermediate chunk?)
  * `status`: http status code. ex: `200`
  * `statusText`: http status text. ex: `OK`
+
+<a name="webpage-onResourceTimeout" />
+#### `onResourceTimeout` ####
+**Introduced:** PhantomJS 1.2  
+This callback is invoked when the a resource requested by the page timeout according to `settings.resourceTimeout`. The only argument to the callback is the `request` metadata object.
+
+Example:
+```js
+page.onResourceTimeout = function(request) {
+    console.log('Response (#' + request.id + '): ' + JSON.stringify(request));
+};
+```
+The `request` metadata object contains extra error related properties:
+
+ * `id`: the number of the requested resource
+ * `method`: http method
+ * `url`: the URL of the requested resource
+ * `time`: Date object containing the date of the request
+ * `headers`: list of http headers
+ * `errorCode`: the error code of the error
+ * `errorString`: text message of the error
 
 <a name="webpage-onUrlChanged" />
 #### `onUrlChanged` ####
