@@ -1,5 +1,7 @@
 ## This Fork
 
+See [branch 1.9lercher](https://github.com/Lercher/phantomjs/tree/1.9lercher) and as a newbe mistake also the 1.9 branch.
+
 The primary goal was to be able to get hold of the text that is actually rendered to a specific page number in a PDF document. This fork adds some windows specific features to the 1.9 branch of PhantomJS
 * Codepage 437 support for proper cmd.exe console logs
 * fs API extension: formatDateTime() to use Qt's date and time formatting options to JavaScript
